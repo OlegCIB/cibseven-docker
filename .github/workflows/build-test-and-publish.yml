@@ -19,7 +19,7 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
       - name: Expose GitHub Runtime
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             Object.keys(process.env).forEach(function (key) {
@@ -59,7 +59,7 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
       - name: Expose GitHub Runtime
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             Object.keys(process.env).forEach(function (key) {
